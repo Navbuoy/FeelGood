@@ -21,3 +21,5 @@ Just unzip the file and throw the FeelGood folder in your Battletech Mods folder
 TIP: Low on weapons and parts? A visit to a small population system might be the fix you need.
 
 2nd TIP: Be patient, sometimes it's just best to stay in orbit for a little while to find what you're looking for.
+
+Special Thanks to Hounfor, Kierk and Haree (and the BT community) for their contributions and allowing this mod to happen. 
